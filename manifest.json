@@ -1,0 +1,51 @@
+{
+  "name": "forbes-30-under-30",
+  "version": "2026-12-08",
+  "release": "v2026-12-08",
+  "createdAt": "2026-12-08T02:44:50.229Z",
+  "rows": 10592,
+  "classes": [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+  ],
+  "files": [
+    {
+      "name": "forbes-30-under-30.parquet",
+      "bytes": 763006,
+      "sha256": "800c3fb3207212ac2f0f8dc15ac1c28b1fe1de3ff66451b244e5972e3056cd54",
+      "url": "https://github.com/scrapetable/forbes-30-under-30/releases/download/v2026-12-08/forbes-30-under-30.parquet"
+    },
+    {
+      "name": "forbes-30-under-30.csv",
+      "bytes": 3936472,
+      "sha256": "291d7329f8bc4087436e8e603920acb9047a0097e2d41bfbc30f78a78f990308",
+      "url": "https://github.com/scrapetable/forbes-30-under-30/releases/download/v2026-12-08/forbes-30-under-30.csv"
+    },
+    {
+      "name": "forbes-30-under-30.json",
+      "bytes": 8301594,
+      "sha256": "ac5d5c145fbef8a66b9320a4a1f6884f8df7aa8e13830d62668f51521057b5e5",
+      "url": "https://github.com/scrapetable/forbes-30-under-30/releases/download/v2026-12-08/forbes-30-under-30.json"
+    },
+    {
+      "name": "forbes-30-under-30-all-tables.zip",
+      "bytes": 2719839,
+      "sha256": "a348444e26f82bfe203068af9c2687f0eb3acc1dd4b985a45c4307716f26e41f",
+      "url": "https://github.com/scrapetable/forbes-30-under-30/releases/download/v2026-12-08/forbes-30-under-30-all-tables.zip"
+    }
+  ]
+}
